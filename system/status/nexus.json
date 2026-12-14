@@ -1,9 +1,9 @@
 {
   "service": "nexus",
-  "updated_at": "2026-12-14T02:49:23.625083Z",
+  "updated_at": "2026-12-14T02:54:24.994520Z",
   "status": "healthy",
   "details": {
-    "uptime_h": 1794.73,
+    "uptime_h": 1794.814,
     "last_command_at": null,
     "mempalace_ok": true,
     "active_users": null
