@@ -1,9 +1,9 @@
 {
   "service": "omoikiri",
-  "updated_at": "2026-12-23T01:29:39.915Z",
+  "updated_at": "2026-12-23T01:34:39.915Z",
   "status": "healthy",
   "details": {
-    "uptime_h": 184.51,
+    "uptime_h": 184.59,
     "baileys_connected": true,
     "last_message_processed_at": "2026-12-23T01:09:53.089Z",
     "supabase_ok": true,
