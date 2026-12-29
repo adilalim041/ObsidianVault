@@ -1,11 +1,11 @@
 {
   "service": "omoikiri",
-  "updated_at": "2026-12-29T11:59:09.380Z",
+  "updated_at": "2026-12-29T12:04:09.381Z",
   "status": "healthy",
   "details": {
-    "uptime_h": 148.59,
+    "uptime_h": 148.67,
     "baileys_connected": true,
-    "last_message_processed_at": "2026-12-29T11:54:36.653Z",
+    "last_message_processed_at": "2026-12-29T12:03:24.529Z",
     "supabase_ok": true,
     "queue_depth": 0
   },
